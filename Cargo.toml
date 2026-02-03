@@ -1,0 +1,13 @@
+[package]
+name = "basic-interpreter"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "basic"
+path = "basic_interpreter.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

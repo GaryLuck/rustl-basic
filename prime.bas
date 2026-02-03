@@ -1,0 +1,22 @@
+10 PRINT "Prime Number Checker"
+20 PRINT "Checking numbers 2 to 20"
+30 PRINT ""
+40 LET N = 2
+50 IF N > 20 THEN 200
+60 LET P = 1
+70 LET I = 2
+80 IF I * I > N THEN 140
+90 LET R = N % I
+100 IF R <> 0 THEN 120
+110 LET P = 0
+120 LET I = I + 1
+130 GOTO 80
+140 IF P = 0 THEN 170
+150 PRINT N, "is prime"
+160 GOTO 180
+170 PRINT N, "is not prime"
+180 LET N = N + 1
+190 GOTO 50
+200 PRINT ""
+210 PRINT "Done!"
+220 END
